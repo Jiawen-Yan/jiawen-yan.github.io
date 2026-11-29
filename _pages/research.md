@@ -57,3 +57,9 @@ author_profile: true
 **2. Does Wall Street Learn from Academic Research? Evidence from Sell-Side Analysts**\
 *- with Ping Gong and Kangying Zhou*\
 *- Best Paper Award at the 2026 CSUF 22nd Annual Haskell & White Academic Conference*
+
+<a id="grade"></a>
+
+**3. Making the GRADE: A Joint Investor-AI Calibration of Disclosure Effectiveness**\
+*- with Abigail Allen, Michael Durney, and Nicholas Guest, 2026*\
+*- [Dataset](/files/datasets/grade/GRADE.csv.zip) · [README](/files/datasets/grade/README.txt)*
